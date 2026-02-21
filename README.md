@@ -1,4 +1,4 @@
-<!-- ![AI_Eval_Pro](assets/social-preview.png) -->
+![AI_Eval_Pro](assets/social-preview.png)
 
 ![Showcase](https://img.shields.io/badge/type-showcase-purple?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.12+-blue?style=flat-square)
